@@ -1,5 +1,16 @@
 [
   {
+    "titel": "Gott und die Welt Cafe",
+    "datum": "Senioren Cafe im CHD",
+    "beschreibung": "Liebe Senioren, wir laden Sie herzlich zu unserem Senioren Café ein, wo Sie neue Freunde treffen, interessante Gespräche führen und sich von biblischen Impulsen inspirieren lassen können. Das Café wird vom CHD und der Gemeinde in der Konkordia gemeinsam veranstaltet. Wir freuen uns auf euer kommen!\n\nTagespflege Rebland (CHD), Steinbacher Str. 79, Steinbach, 76534 Baden Baden - Steinbach"
+  },
+  {
+    "titel": "Wohnung gesucht",
+    "datum": "SOFORT",
+    "beschreibung": "Eine Familie aus unserer Mitte braucht ab Januar 2027 ein neues Zuhause. Falls du eine passende Wohnung kennst oder davon hörst, sag es gern weiter und melde dich direkt bei Angela.\nangela_lindemann@web.de",
+    "bild": "assets/images/ankuendigungen/wohnunggesucht-1796210240907.jpg"
+  },
+  {
     "titel": "Ausrichtung 2034 - Finanzen",
     "datum": "Wichtige Infomrationen",
     "beschreibung": "Am Sonntag hat uns Johannes mit hineingenommen in unsere strategische Ausrichtung bis 2034, also in die Frage, wohin Gott uns als Gemeinde führt. Außerdem hat der Finanzrat wichtige Infos zu unseren Gemeindefinanzen weitergegeben: Schaut euch dazu gern das Video an!",
@@ -9,22 +20,16 @@
     "startseite": true
   },
   {
-    "titel": "Christen in der Verfolgung",
-    "datum": "29.11 | 10.00 | Konkordia",
-    "beschreibung": "Christsein in der Verfolgung - was hat das mit uns zu tun?\n\nherzliche Einladung zum Gottesdienst mit Gerhard Pfeiffer von OpenDoors.",
-    "bild": "assets/images/ankuendigungen/verfolgung26-1793698183988.jpg",
-    "link": "https://www.gemeinde-konkordia.de/gottesdienste",
-    "linkText": "Gottesdienste"
-  },
-  {
-    "titel": "Umbau in der Eisenbahnstraße",
-    "datum": "Konkordia",
-    "beschreibung": "Der Umbau in der Eisenbahnstraße ist fast geschafft. Wir sind dankbar und begeistert, wie viel in den letzten Wochen entstanden ist. Die VHS hat bereits die ersten Kurse bei uns abgehalten, und die Rückmeldungen sind positiv.\n\nEin riesiges Dankeschön an unser Instandhaltungsteam und an alle fleißigen Helfer, die mit angepackt, ihre Zeit geschenkt und Hand in Hand gearbeitet haben. Ihr habt diesen Ort mitgestaltet.",
-    "bild": "assets/images/ankuendigungen/leben1126a-1794406070064.jpg",
+    "titel": "Weihnachtskino",
+    "datum": "13.12. | 16:00 Uhr | Konkordia",
+    "beschreibung": "Du bist eingeladen zum Weihnachtskino in der Konkordia.\n\nDrei Filme laufen parallel: zwei für Kinder, einer für Erwachsene. Unser Begrüßungsdienst zeigt euch, wo welcher Film läuft. Popcorn & Getränke stehen bereit.\n\nAnmeldung bis zum 7.12. unter g.trapp@gemeinde-konkordia.de\nDie Erziehungsberechtigten sind während der gesamten Veranstaltungsdauer für die Aufsicht ihrer Kinder verantwortlich. Kinder unter 6 Jahren dürfen die Filme nur in Begleitung eines Erziehungsberechtigten sehen.",
+    "bild": "assets/images/ankuendigungen/wkino26-1793698731492.jpg",
+    "link": "https://storage1.snappages.site/S74RKH/assets/files/Kino26-R.pdf",
+    "linkText": "Infos zu den Filmen",
     "startseite": true
   },
   {
-    "titel": "🎬🎄 Weihnachtskino",
+    "titel": "🎬🎄 Weihnachtskino - Mitarbeiter",
     "datum": "13.12.26",
     "beschreibung": "Unser Weihnachtskino ist jedes Jahr eines der Highlights in der Konkordia: Der Saal ist voll, Familien, Freunde und Nachbarn kommen zusammen, Kinderaugen leuchten – und viele Gäste erleben dabei zum ersten Mal unsere Gemeinde von innen. Genau das macht diesen Abend so wertvoll.\n\nDamit sich alle bei uns willkommen und wohlfühlen, brauchen wir ein starkes Team. Und dafür brauchen wir dich!\n\nDu kannst dich im Gottesdienstsaal oder online eintragen.\n\nLass uns gemeinsam einen Abend gestalten, an dem Menschen spüren: Hier bin ich willkommen. Danke, dass du dabei bist! ❤️",
     "bild": "assets/images/ankuendigungen/wkino26-1793698731492.jpg",
@@ -52,6 +57,14 @@
     "beschreibung": "Wie?\nWir möchten einen gemeinsamen Abend verbringen, bei dem wir in weihnachtlicher Atmosphäre zusammen essen, singen und Heiligabend feiern. \n\nWo?\nIn den Räumen der \nGemeinde in der Konkordia Bühl.\nEisenbahnstraße 31, 77815 Bühl. \n\nWann?\nAn Heiligabend von 17:30 - 21 Uhr.\n\nAnmeldung: \nUm dabei zu sein kannst Du dich telefonisch, per E-Mail oder online anmelden.\n\nTelefon: 07223 9947580\nE-Mail: office@gemeinde-konkordia.de\n\nEs wäre klasse, wenn Du eine Nachspeise mitbringen könntest. Gib uns diesbezüglich gerne bei deiner Anmeldung Bescheid.",
     "bild": "assets/images/ankuendigungen/keinerallein26-1795698658925.jpg",
     "link": "mailto:office@gemeinde-konkordia.de?subject=Anmeldung%20An%20Weihnachten%20i%28s%29st%20keiner%20allein%21",
+    "linkText": "Anmeldung"
+  },
+  {
+    "titel": "Mitarbeiterdank Frühstück",
+    "datum": "30.01.27 | 9:30 Uhr | Konkordia",
+    "beschreibung": "**FRÜHSTÜCKAUF DEM BAUERNHOF**\n\nAlle Mitarbeitenden sind herzlich eingeladen, gern auch mit Kindern. Bitte Hunger mitbringen!\n\nAnmeldeweg: www.gemeinde-konkordia.de/news oder per Email an office@gemeinde-konkordia.de bis 17.01.2027. \n\nVon 11 bis 12 Uhr bieten wir ein Kinderprogramm an, in der übrigen Zeit sind die Erziehungsberechtigten für die Aufsicht ihrer Kinder verantwortlich.",
+    "bild": "assets/images/ankuendigungen/fruehstueck-auf-dem-bauernhof-1200x675-1796210426666.jpg",
+    "link": "https://gemeindekonkordia.church.tools/publicgroup/397",
     "linkText": "Anmeldung"
   },
   {
