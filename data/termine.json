@@ -24,10 +24,10 @@
     "link": ""
   },
   {
-    "id": "1113813_2026-12-04T17:00:00Z",
-    "title": "Ankerplatz Weihnachtsfeier",
+    "id": "1113122_2026-12-04T17:00:00Z",
+    "title": "Hauskreis Ralph",
     "startDate": "2026-12-04T17:00:00Z",
-    "endDate": "2026-12-04T22:00:00Z",
+    "endDate": "2026-12-04T20:00:00Z",
     "category": "Sonstige Veranstaltung",
     "color": "#16a765",
     "image": "assets/images/placeholder.jpg",
@@ -36,10 +36,10 @@
     "link": ""
   },
   {
-    "id": "1113122_2026-12-04T17:00:00Z",
-    "title": "Hauskreis Ralph",
+    "id": "1113813_2026-12-04T17:00:00Z",
+    "title": "Ankerplatz Weihnachtsfeier",
     "startDate": "2026-12-04T17:00:00Z",
-    "endDate": "2026-12-04T20:00:00Z",
+    "endDate": "2026-12-04T22:00:00Z",
     "category": "Sonstige Veranstaltung",
     "color": "#16a765",
     "image": "assets/images/placeholder.jpg",
@@ -384,6 +384,18 @@
     "link": ""
   },
   {
+    "id": "1113319_2026-12-23T15:00:00Z",
+    "title": "Weihnachten is(s)t keiner allein",
+    "startDate": "2026-12-23T15:00:00Z",
+    "endDate": "2026-12-23T21:00:00Z",
+    "category": "Sonstige Veranstaltung",
+    "color": "#16a765",
+    "image": "assets/images/placeholder.jpg",
+    "location": "Gemeinde in der Konkordia Bühl, Eisenbahnstrasse 31, 77815 Bühl",
+    "description": "",
+    "link": ""
+  },
+  {
     "id": "1109051_2026-12-24T14:30:00Z",
     "title": "Gebet vor dem Gottesdienst",
     "startDate": "2026-12-24T14:30:00Z",
@@ -408,14 +420,14 @@
     "link": "https://www.gemeinde-konkordia.de/gottesdienst"
   },
   {
-    "id": "1113319_2026-12-24T16:30:00Z",
+    "id": "1114372_2026-12-24T16:30:00Z",
     "title": "Weihnachten is(s)t keiner allein",
     "startDate": "2026-12-24T16:30:00Z",
     "endDate": "2026-12-24T21:00:00Z",
     "category": "Sonstige Veranstaltung",
     "color": "#16a765",
     "image": "assets/images/placeholder.jpg",
-    "location": "Gemeinde in der Konkordia Bühl, Eisenbahnstrasse 31, 77815 Bühl",
+    "location": "",
     "description": "",
     "link": ""
   },
@@ -564,6 +576,18 @@
     "link": ""
   },
   {
+    "id": "1114345_2027-01-13T18:30:00Z",
+    "title": "Nachwuchsleiter Aufbau 1/5",
+    "startDate": "2027-01-13T18:30:00Z",
+    "endDate": "2027-01-13T20:00:00Z",
+    "category": "Sonstige Veranstaltung",
+    "color": "#16a765",
+    "image": "assets/images/placeholder.jpg",
+    "location": "",
+    "description": "",
+    "link": ""
+  },
+  {
     "id": "1113909_2027-01-14T16:00:00Z",
     "title": "Alpha Jünger",
     "startDate": "2027-01-14T16:00:00Z",
@@ -648,6 +672,18 @@
     "link": ""
   },
   {
+    "id": "1114348_2027-01-20T18:30:00Z",
+    "title": "Nachwuchsleiter Aufbau 2/5",
+    "startDate": "2027-01-20T18:30:00Z",
+    "endDate": "2027-01-20T20:00:00Z",
+    "category": "Sonstige Veranstaltung",
+    "color": "#16a765",
+    "image": "assets/images/placeholder.jpg",
+    "location": "",
+    "description": "",
+    "link": ""
+  },
+  {
     "id": "1113909_2027-01-21T16:00:00Z",
     "title": "Alpha Jünger",
     "startDate": "2027-01-21T16:00:00Z",
@@ -717,6 +753,18 @@
     "image": "assets/images/placeholder.jpg",
     "location": "",
     "description": "Ralph Weber leitet die Gruppe",
+    "link": ""
+  },
+  {
+    "id": "1114351_2027-01-27T18:30:00Z",
+    "title": "Nachwuchsleiter Aufbau 3/5",
+    "startDate": "2027-01-27T18:30:00Z",
+    "endDate": "2027-01-27T20:00:00Z",
+    "category": "Sonstige Veranstaltung",
+    "color": "#16a765",
+    "image": "assets/images/placeholder.jpg",
+    "location": "",
+    "description": "",
     "link": ""
   },
   {
@@ -801,6 +849,18 @@
     "image": "assets/images/placeholder.jpg",
     "location": "",
     "description": "Ralph Weber leitet die Gruppe",
+    "link": ""
+  },
+  {
+    "id": "1114354_2027-02-03T18:30:00Z",
+    "title": "Nachwuchsleiter Aufbau 4/5",
+    "startDate": "2027-02-03T18:30:00Z",
+    "endDate": "2027-02-03T20:00:00Z",
+    "category": "Sonstige Veranstaltung",
+    "color": "#16a765",
+    "image": "assets/images/placeholder.jpg",
+    "location": "",
+    "description": "",
     "link": ""
   },
   {
@@ -912,6 +972,18 @@
     "link": ""
   },
   {
+    "id": "1114342_2027-02-12T18:30:00Z",
+    "title": "Teamleitertreffen",
+    "startDate": "2027-02-12T18:30:00Z",
+    "endDate": "2027-02-12T20:00:00Z",
+    "category": "Sonstige Veranstaltung",
+    "color": "#16a765",
+    "image": "assets/images/placeholder.jpg",
+    "location": "Gemeinde in der Konkordia Bühl, Eisenbahnstrasse 31, 77815 Bühl",
+    "description": "",
+    "link": ""
+  },
+  {
     "id": "1110922_2027-02-14T08:30:00Z",
     "title": "Gebet vor dem Gottesdienst",
     "startDate": "2027-02-14T08:30:00Z",
@@ -936,6 +1008,18 @@
     "link": "https://www.gemeinde-konkordia.de/gottesdienst"
   },
   {
+    "id": "1114357_2027-02-14T10:30:00Z",
+    "title": "Forum Konkordia",
+    "startDate": "2027-02-14T10:30:00Z",
+    "endDate": "2027-02-14T11:00:00Z",
+    "category": "Sonstige Veranstaltung",
+    "color": "#16a765",
+    "image": "assets/images/placeholder.jpg",
+    "location": "",
+    "description": "",
+    "link": ""
+  },
+  {
     "id": "1113848_2027-02-15T14:30:00Z",
     "title": "Espresso & mehr...",
     "startDate": "2027-02-15T14:30:00Z",
@@ -957,6 +1041,18 @@
     "image": "assets/images/placeholder.jpg",
     "location": "",
     "description": "Ralph Weber leitet die Gruppe",
+    "link": ""
+  },
+  {
+    "id": "1114360_2027-02-17T18:30:00Z",
+    "title": "Nachwuchsleiter Aufbau 5/5",
+    "startDate": "2027-02-17T18:30:00Z",
+    "endDate": "2027-02-17T20:00:00Z",
+    "category": "Sonstige Veranstaltung",
+    "color": "#16a765",
+    "image": "assets/images/placeholder.jpg",
+    "location": "",
+    "description": "",
     "link": ""
   },
   {
@@ -1065,6 +1161,18 @@
     "image": "assets/images/placeholder.jpg",
     "location": "",
     "description": "Gruppe von leidenschaftlichen Startern im Glauben teilen Leben und lernen Jesus immer besser kennen.",
+    "link": ""
+  },
+  {
+    "id": "1114363_2027-02-25T18:30:00Z",
+    "title": "Seelsorge-Abend",
+    "startDate": "2027-02-25T18:30:00Z",
+    "endDate": "2027-02-25T20:00:00Z",
+    "category": "Sonstige Veranstaltung",
+    "color": "#16a765",
+    "image": "assets/images/placeholder.jpg",
+    "location": "",
+    "description": "Mit Ängsten leben in unsicheren Zeiten",
     "link": ""
   },
   {
