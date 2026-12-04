@@ -42,6 +42,36 @@ async function apiGet(endpoint) {
   return res.json();
 }
 
+// Prüft anhand der ersten Bytes, ob es sich um ein JPEG, PNG, GIF oder WebP handelt.
+function isImageBuffer(buf) {
+  if (!buf || buf.length < 12) return false;
+  const jpeg = buf[0] === 0xFF && buf[1] === 0xD8 && buf[2] === 0xFF;
+  const png  = buf.subarray(0, 8).equals(Buffer.from([0x89, 0x50, 0x4E, 0x47, 0x0D, 0x0A, 0x1A, 0x0A]));
+  const gif  = buf.subarray(0, 4).toString('ascii') === 'GIF8';
+  const webp = buf.subarray(0, 4).toString('ascii') === 'RIFF' && buf.subarray(8, 12).toString('ascii') === 'WEBP';
+  return jpeg || png || gif || webp;
+}
+
+// Entfernt Dateien in assets/images/ (oberste Ebene), die keine Bilder sind –
+// z. B. HTML-Seiten aus früheren fehlgeschlagenen Downloads.
+function removeInvalidImages() {
+  let removed = 0;
+  for (const name of fs.readdirSync(IMAGES_DIR)) {
+    if (!/\.(jpe?g|png|gif|webp)$/i.test(name)) continue;
+    const file = path.join(IMAGES_DIR, name);
+    if (!fs.statSync(file).isFile()) continue;
+    const fd = fs.openSync(file, 'r');
+    const head = Buffer.alloc(12);
+    fs.readSync(fd, head, 0, 12, 0);
+    fs.closeSync(fd);
+    if (!isImageBuffer(head)) {
+      fs.unlinkSync(file);
+      removed++;
+    }
+  }
+  if (removed) console.log(`  ${removed} ungültige Bilddatei(en) entfernt.`);
+}
+
 async function downloadFile(url, destPath) {
   // Bilder sind securityLevelId=0 (öffentlich) – kein Auth-Header nötig.
   // Redirects manuell folgen um Loops durch den Auth-Header zu vermeiden.
@@ -64,6 +94,14 @@ async function downloadFile(url, destPath) {
     }
     const buffer = Buffer.from(await res.arrayBuffer());
     if (buffer.length < 500) return false;
+    // ChurchTools liefert bei nicht freigegebenen Bildern statt eines Fehlers
+    // die öffentliche Start-/Login-Seite (HTML) mit Status 200. Nur echte
+    // Bilddateien speichern.
+    if (!isImageBuffer(buffer)) {
+      const type = res.headers.get('content-type') || 'unbekannt';
+      console.warn(`  Bild-Download: keine Bilddatei (Content-Type: ${type}) für ${url}`);
+      return false;
+    }
     fs.writeFileSync(destPath, buffer);
     return true;
   }
@@ -111,6 +149,7 @@ async function fetchAppointments(from, to) {
 async function main() {
   fs.mkdirSync(IMAGES_DIR, { recursive: true });
   fs.mkdirSync(path.dirname(TERMINE_FILE), { recursive: true });
+  removeInvalidImages();
 
   // Datumsbereich: heute → +90 Tage
   const now = new Date();
