@@ -1,33 +1,9 @@
 [
   {
-    "id": "1110244_2026-12-03T14:00:00Z",
-    "title": "Gott und die Welt Cafe",
-    "startDate": "2026-12-03T14:00:00Z",
-    "endDate": "2026-12-03T15:30:00Z",
-    "category": "Senioren",
-    "color": "#a47ae2",
-    "image": "assets/images/1110244_2026_12_03T14_00_00Z.jpg",
-    "location": "Tagespflege Rebland (CHD), Steinbacher Str. 79, 76534 Baden Baden - Steinbach",
-    "description": "Liebe Senioren, wir laden Sie herzlich zu unserem Senioren Café ein, wo Sie neue Freunde treffen, interessante Gespräche führen und sich von biblischen Impulsen inspirieren lassen können. Das Café wird vom CHD und der Gemeinde in der Konkordia gemeinsam veranstaltet. Wir freuen uns auf euer kommen!",
-    "link": ""
-  },
-  {
-    "id": "1113451_2026-12-03T16:00:00Z",
-    "title": "Alpha Jünger",
-    "startDate": "2026-12-03T16:00:00Z",
-    "endDate": "2026-12-03T18:00:00Z",
-    "category": "Sonstige Veranstaltung",
-    "color": "#16a765",
-    "image": "assets/images/placeholder.jpg",
-    "location": "",
-    "description": "Gruppe von leidenschaftlichen Startern im Glauben teilen Leben und lernen Jesus immer besser kennen.",
-    "link": ""
-  },
-  {
-    "id": "1113122_2026-12-04T17:00:00Z",
-    "title": "Hauskreis Ralph",
+    "id": "1113813_2026-12-04T17:00:00Z",
+    "title": "Ankerplatz Weihnachtsfeier",
     "startDate": "2026-12-04T17:00:00Z",
-    "endDate": "2026-12-04T20:00:00Z",
+    "endDate": "2026-12-04T22:00:00Z",
     "category": "Sonstige Veranstaltung",
     "color": "#16a765",
     "image": "assets/images/placeholder.jpg",
@@ -36,10 +12,10 @@
     "link": ""
   },
   {
-    "id": "1113813_2026-12-04T17:00:00Z",
-    "title": "Ankerplatz Weihnachtsfeier",
+    "id": "1113122_2026-12-04T17:00:00Z",
+    "title": "Hauskreis Ralph",
     "startDate": "2026-12-04T17:00:00Z",
-    "endDate": "2026-12-04T22:00:00Z",
+    "endDate": "2026-12-04T20:00:00Z",
     "category": "Sonstige Veranstaltung",
     "color": "#16a765",
     "image": "assets/images/placeholder.jpg",
@@ -1233,6 +1209,18 @@
     "image": "assets/images/placeholder.jpg",
     "location": "",
     "description": "Ralph Weber leitet die Gruppe",
+    "link": ""
+  },
+  {
+    "id": "1113909_2027-03-04T16:00:00Z",
+    "title": "Alpha Jünger",
+    "startDate": "2027-03-04T16:00:00Z",
+    "endDate": "2027-03-04T18:00:00Z",
+    "category": "Sonstige Veranstaltung",
+    "color": "#16a765",
+    "image": "assets/images/placeholder.jpg",
+    "location": "",
+    "description": "Gruppe von leidenschaftlichen Startern im Glauben teilen Leben und lernen Jesus immer besser kennen.",
     "link": ""
   }
 ]
