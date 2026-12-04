@@ -1,29 +1,5 @@
 [
   {
-    "id": "1113813_2026-12-04T17:00:00Z",
-    "title": "Ankerplatz Weihnachtsfeier",
-    "startDate": "2026-12-04T17:00:00Z",
-    "endDate": "2026-12-04T22:00:00Z",
-    "category": "Sonstige Veranstaltung",
-    "color": "#16a765",
-    "image": "assets/images/placeholder.jpg",
-    "location": "",
-    "description": "",
-    "link": ""
-  },
-  {
-    "id": "1113122_2026-12-04T17:00:00Z",
-    "title": "Hauskreis Ralph",
-    "startDate": "2026-12-04T17:00:00Z",
-    "endDate": "2026-12-04T20:00:00Z",
-    "category": "Sonstige Veranstaltung",
-    "color": "#16a765",
-    "image": "assets/images/placeholder.jpg",
-    "location": "",
-    "description": "",
-    "link": ""
-  },
-  {
     "id": "1110987_2026-12-05T09:30:00Z",
     "title": "Evangel. Aktion im Advent",
     "startDate": "2026-12-05T09:30:00Z",
@@ -42,7 +18,7 @@
     "endDate": "2026-12-06T08:45:00Z",
     "category": "Sonstige Veranstaltung",
     "color": "#16a765",
-    "image": "assets/images/placeholder.jpg",
+    "image": "assets/images/1110922_2026_12_06T08_30_00Z.jpg",
     "location": "Konkordia Gebetsraum, Eisenbahnstraße 31, 77815 Bühl",
     "description": "Herzliche Einladung den Gottesdienst mit gemeinsamem Gebet zu beginnen.",
     "link": ""
@@ -54,7 +30,7 @@
     "endDate": "2026-12-06T10:30:00Z",
     "category": "Gottesdienst",
     "color": "#fbd75b",
-    "image": "assets/images/placeholder.jpg",
+    "image": "assets/images/1111071_2026_12_06T09_00_00Z.jpg",
     "location": "Eisenbahnstraße 31, 77815 Bühl",
     "description": "Der Gottesdienst ist unser Highlight der Woche! Wir lieben den Sonntag!\nAls Kirche feiern wir Gott, beten ihn an, hören eine herausfordernde Predigt und haben eine liebevolle Zeit der Gemeinschaft miteinander.",
     "link": "https://www.gemeinde-konkordia.de/gottesdienst"
@@ -90,7 +66,7 @@
     "endDate": "2026-12-09T10:00:00Z",
     "category": "Sonstige Veranstaltung",
     "color": "#16a765",
-    "image": "assets/images/placeholder.jpg",
+    "image": "assets/images/1112719_2026_12_09T08_30_00Z.jpg",
     "location": "Gemeinde in der Konkordia Bühl, Eisenbahnstrasse 31, 77815 Bühl",
     "description": "Der Alltag als Mama kann wirklich herausfordernd sein.\nWie gut tut es da, sich mit anderen Müttern zu treffen, sich auszutauschen und mit den Kindern spielerische Gemeinschaft zu haben!",
     "link": "https://www.gemeinde-konkordia.de/frauen"
@@ -162,7 +138,7 @@
     "endDate": "2026-12-13T08:45:00Z",
     "category": "Sonstige Veranstaltung",
     "color": "#16a765",
-    "image": "assets/images/placeholder.jpg",
+    "image": "assets/images/1110922_2026_12_13T08_30_00Z.jpg",
     "location": "Konkordia Gebetsraum, Eisenbahnstraße 31, 77815 Bühl",
     "description": "Herzliche Einladung den Gottesdienst mit gemeinsamem Gebet zu beginnen.",
     "link": ""
@@ -174,7 +150,7 @@
     "endDate": "2026-12-13T10:30:00Z",
     "category": "Gottesdienst",
     "color": "#fbd75b",
-    "image": "assets/images/placeholder.jpg",
+    "image": "assets/images/1111071_2026_12_13T09_00_00Z.jpg",
     "location": "Eisenbahnstraße 31, 77815 Bühl",
     "description": "Der Gottesdienst ist unser Highlight der Woche! Wir lieben den Sonntag!\nAls Kirche feiern wir Gott, beten ihn an, hören eine herausfordernde Predigt und haben eine liebevolle Zeit der Gemeinschaft miteinander.",
     "link": "https://www.gemeinde-konkordia.de/gottesdienst"
@@ -222,7 +198,7 @@
     "endDate": "2026-12-16T10:00:00Z",
     "category": "Sonstige Veranstaltung",
     "color": "#16a765",
-    "image": "assets/images/placeholder.jpg",
+    "image": "assets/images/1112719_2026_12_16T08_30_00Z.jpg",
     "location": "Gemeinde in der Konkordia Bühl, Eisenbahnstrasse 31, 77815 Bühl",
     "description": "Der Alltag als Mama kann wirklich herausfordernd sein.\nWie gut tut es da, sich mit anderen Müttern zu treffen, sich auszutauschen und mit den Kindern spielerische Gemeinschaft zu haben!",
     "link": "https://www.gemeinde-konkordia.de/frauen"
@@ -246,7 +222,7 @@
     "endDate": "2026-12-17T18:30:00Z",
     "category": "Sonstige Veranstaltung",
     "color": "#16a765",
-    "image": "assets/images/placeholder.jpg",
+    "image": "assets/images/1113189_2026_12_17T17_30_00Z.jpg",
     "location": "Gemeindezentrum Johanneskirche Raum 5, Johannesstr. 5, 77815 Bühl",
     "description": "Wir laden herzlich zum ökumenischen Gebetstreffen für unsere Stadt Bühl ein. Gemeinsam wollen wir für die Menschen, Anliegen und Herausforderungen unserer Stadt beten und Gottes Segen für Bühl erbitten. Christinnen und Christen aller Konfessionen sind willkommen, in Gemeinschaft zu beten und die Verbundenheit im Glauben zu erleben.",
     "link": ""
@@ -306,7 +282,7 @@
     "endDate": "2026-12-20T08:45:00Z",
     "category": "Sonstige Veranstaltung",
     "color": "#16a765",
-    "image": "assets/images/placeholder.jpg",
+    "image": "assets/images/1110922_2026_12_20T08_30_00Z.jpg",
     "location": "Konkordia Gebetsraum, Eisenbahnstraße 31, 77815 Bühl",
     "description": "Herzliche Einladung den Gottesdienst mit gemeinsamem Gebet zu beginnen.",
     "link": ""
@@ -318,7 +294,7 @@
     "endDate": "2026-12-20T10:30:00Z",
     "category": "Gottesdienst",
     "color": "#fbd75b",
-    "image": "assets/images/placeholder.jpg",
+    "image": "assets/images/1113851_2026_12_20T09_00_00Z.jpg",
     "location": "Eisenbahnstraße 31, 77815 Bühl",
     "description": "Der Gottesdienst ist unser Highlight der Woche! Wir lieben den Sonntag!\nAls Kirche feiern wir Gott, beten ihn an, hören eine herausfordernde Predigt und haben eine liebevolle Zeit der Gemeinschaft miteinander.",
     "link": "https://www.gemeinde-konkordia.de/gottesdienst"
@@ -450,7 +426,7 @@
     "endDate": "2027-01-03T08:45:00Z",
     "category": "Sonstige Veranstaltung",
     "color": "#16a765",
-    "image": "assets/images/placeholder.jpg",
+    "image": "assets/images/1110922_2027_01_03T08_30_00Z.jpg",
     "location": "Konkordia Gebetsraum, Eisenbahnstraße 31, 77815 Bühl",
     "description": "Herzliche Einladung den Gottesdienst mit gemeinsamem Gebet zu beginnen.",
     "link": ""
@@ -462,7 +438,7 @@
     "endDate": "2027-01-03T10:30:00Z",
     "category": "Gottesdienst",
     "color": "#fbd75b",
-    "image": "assets/images/placeholder.jpg",
+    "image": "assets/images/1113857_2027_01_03T09_00_00Z.jpg",
     "location": "Eisenbahnstraße 31, 77815 Bühl",
     "description": "Der Gottesdienst ist unser Highlight der Woche! Wir lieben den Sonntag!\nAls Kirche feiern wir Gott, beten ihn an, hören eine herausfordernde Predigt und haben eine liebevolle Zeit der Gemeinschaft miteinander.",
     "link": "https://www.gemeinde-konkordia.de/gottesdienst"
@@ -510,7 +486,7 @@
     "endDate": "2027-01-10T08:45:00Z",
     "category": "Sonstige Veranstaltung",
     "color": "#16a765",
-    "image": "assets/images/placeholder.jpg",
+    "image": "assets/images/1110922_2027_01_10T08_30_00Z.jpg",
     "location": "Konkordia Gebetsraum, Eisenbahnstraße 31, 77815 Bühl",
     "description": "Herzliche Einladung den Gottesdienst mit gemeinsamem Gebet zu beginnen.",
     "link": ""
@@ -522,7 +498,7 @@
     "endDate": "2027-01-10T10:30:00Z",
     "category": "Gottesdienst",
     "color": "#fbd75b",
-    "image": "assets/images/placeholder.jpg",
+    "image": "assets/images/1113860_2027_01_10T09_00_00Z.jpg",
     "location": "Eisenbahnstraße 31, 77815 Bühl",
     "description": "Der Gottesdienst ist unser Highlight der Woche! Wir lieben den Sonntag!\nAls Kirche feiern wir Gott, beten ihn an, hören eine herausfordernde Predigt und haben eine liebevolle Zeit der Gemeinschaft miteinander.",
     "link": "https://www.gemeinde-konkordia.de/gottesdienst"
@@ -606,7 +582,7 @@
     "endDate": "2027-01-17T08:45:00Z",
     "category": "Sonstige Veranstaltung",
     "color": "#16a765",
-    "image": "assets/images/placeholder.jpg",
+    "image": "assets/images/1110922_2027_01_17T08_30_00Z.jpg",
     "location": "Konkordia Gebetsraum, Eisenbahnstraße 31, 77815 Bühl",
     "description": "Herzliche Einladung den Gottesdienst mit gemeinsamem Gebet zu beginnen.",
     "link": ""
@@ -618,7 +594,7 @@
     "endDate": "2027-01-17T10:30:00Z",
     "category": "Gottesdienst",
     "color": "#fbd75b",
-    "image": "assets/images/placeholder.jpg",
+    "image": "assets/images/1113863_2027_01_17T09_00_00Z.jpg",
     "location": "Eisenbahnstraße 31, 77815 Bühl",
     "description": "Der Gottesdienst ist unser Highlight der Woche! Wir lieben den Sonntag!\nAls Kirche feiern wir Gott, beten ihn an, hören eine herausfordernde Predigt und haben eine liebevolle Zeit der Gemeinschaft miteinander.",
     "link": "https://www.gemeinde-konkordia.de/gottesdienst"
@@ -690,7 +666,7 @@
     "endDate": "2027-01-24T08:45:00Z",
     "category": "Sonstige Veranstaltung",
     "color": "#16a765",
-    "image": "assets/images/placeholder.jpg",
+    "image": "assets/images/1110922_2027_01_24T08_30_00Z.jpg",
     "location": "Konkordia Gebetsraum, Eisenbahnstraße 31, 77815 Bühl",
     "description": "Herzliche Einladung den Gottesdienst mit gemeinsamem Gebet zu beginnen.",
     "link": ""
@@ -702,7 +678,7 @@
     "endDate": "2027-01-24T10:30:00Z",
     "category": "Gottesdienst",
     "color": "#fbd75b",
-    "image": "assets/images/placeholder.jpg",
+    "image": "assets/images/1113863_2027_01_24T09_00_00Z.jpg",
     "location": "Eisenbahnstraße 31, 77815 Bühl",
     "description": "Der Gottesdienst ist unser Highlight der Woche! Wir lieben den Sonntag!\nAls Kirche feiern wir Gott, beten ihn an, hören eine herausfordernde Predigt und haben eine liebevolle Zeit der Gemeinschaft miteinander.",
     "link": "https://www.gemeinde-konkordia.de/gottesdienst"
@@ -786,7 +762,7 @@
     "endDate": "2027-01-31T08:45:00Z",
     "category": "Sonstige Veranstaltung",
     "color": "#16a765",
-    "image": "assets/images/placeholder.jpg",
+    "image": "assets/images/1110922_2027_01_31T08_30_00Z.jpg",
     "location": "Konkordia Gebetsraum, Eisenbahnstraße 31, 77815 Bühl",
     "description": "Herzliche Einladung den Gottesdienst mit gemeinsamem Gebet zu beginnen.",
     "link": ""
@@ -798,7 +774,7 @@
     "endDate": "2027-01-31T10:30:00Z",
     "category": "Gottesdienst",
     "color": "#fbd75b",
-    "image": "assets/images/placeholder.jpg",
+    "image": "assets/images/1113863_2027_01_31T09_00_00Z.jpg",
     "location": "Eisenbahnstraße 31, 77815 Bühl",
     "description": "Der Gottesdienst ist unser Highlight der Woche! Wir lieben den Sonntag!\nAls Kirche feiern wir Gott, beten ihn an, hören eine herausfordernde Predigt und haben eine liebevolle Zeit der Gemeinschaft miteinander.",
     "link": "https://www.gemeinde-konkordia.de/gottesdienst"
@@ -882,7 +858,7 @@
     "endDate": "2027-02-07T08:45:00Z",
     "category": "Sonstige Veranstaltung",
     "color": "#16a765",
-    "image": "assets/images/placeholder.jpg",
+    "image": "assets/images/1110922_2027_02_07T08_30_00Z.jpg",
     "location": "Konkordia Gebetsraum, Eisenbahnstraße 31, 77815 Bühl",
     "description": "Herzliche Einladung den Gottesdienst mit gemeinsamem Gebet zu beginnen.",
     "link": ""
@@ -894,7 +870,7 @@
     "endDate": "2027-02-07T10:30:00Z",
     "category": "Gottesdienst",
     "color": "#fbd75b",
-    "image": "assets/images/placeholder.jpg",
+    "image": "assets/images/1113863_2027_02_07T09_00_00Z.jpg",
     "location": "Eisenbahnstraße 31, 77815 Bühl",
     "description": "Der Gottesdienst ist unser Highlight der Woche! Wir lieben den Sonntag!\nAls Kirche feiern wir Gott, beten ihn an, hören eine herausfordernde Predigt und haben eine liebevolle Zeit der Gemeinschaft miteinander.",
     "link": "https://www.gemeinde-konkordia.de/gottesdienst"
@@ -966,7 +942,7 @@
     "endDate": "2027-02-14T08:45:00Z",
     "category": "Sonstige Veranstaltung",
     "color": "#16a765",
-    "image": "assets/images/placeholder.jpg",
+    "image": "assets/images/1110922_2027_02_14T08_30_00Z.jpg",
     "location": "Konkordia Gebetsraum, Eisenbahnstraße 31, 77815 Bühl",
     "description": "Herzliche Einladung den Gottesdienst mit gemeinsamem Gebet zu beginnen.",
     "link": ""
@@ -978,7 +954,7 @@
     "endDate": "2027-02-14T10:30:00Z",
     "category": "Gottesdienst",
     "color": "#fbd75b",
-    "image": "assets/images/placeholder.jpg",
+    "image": "assets/images/1113863_2027_02_14T09_00_00Z.jpg",
     "location": "Eisenbahnstraße 31, 77815 Bühl",
     "description": "Der Gottesdienst ist unser Highlight der Woche! Wir lieben den Sonntag!\nAls Kirche feiern wir Gott, beten ihn an, hören eine herausfordernde Predigt und haben eine liebevolle Zeit der Gemeinschaft miteinander.",
     "link": "https://www.gemeinde-konkordia.de/gottesdienst"
@@ -1086,7 +1062,7 @@
     "endDate": "2027-02-21T08:45:00Z",
     "category": "Sonstige Veranstaltung",
     "color": "#16a765",
-    "image": "assets/images/placeholder.jpg",
+    "image": "assets/images/1110922_2027_02_21T08_30_00Z.jpg",
     "location": "Konkordia Gebetsraum, Eisenbahnstraße 31, 77815 Bühl",
     "description": "Herzliche Einladung den Gottesdienst mit gemeinsamem Gebet zu beginnen.",
     "link": ""
@@ -1098,7 +1074,7 @@
     "endDate": "2027-02-21T11:00:00Z",
     "category": "Gottesdienst",
     "color": "#fbd75b",
-    "image": "assets/images/placeholder.jpg",
+    "image": "assets/images/1113854_2027_02_21T09_00_00Z.jpg",
     "location": "Eisenbahnstraße 31, 77815 Bühl",
     "description": "Der Gottesdienst ist unser Highlight der Woche! Wir lieben den Sonntag!\nAls Kirche feiern wir Gott, beten ihn an, hören eine herausfordernde Predigt und haben eine liebevolle Zeit der Gemeinschaft miteinander.",
     "link": "https://www.gemeinde-konkordia.de/gottesdienst"
@@ -1170,7 +1146,7 @@
     "endDate": "2027-02-28T08:45:00Z",
     "category": "Sonstige Veranstaltung",
     "color": "#16a765",
-    "image": "assets/images/placeholder.jpg",
+    "image": "assets/images/1110922_2027_02_28T08_30_00Z.jpg",
     "location": "Konkordia Gebetsraum, Eisenbahnstraße 31, 77815 Bühl",
     "description": "Herzliche Einladung den Gottesdienst mit gemeinsamem Gebet zu beginnen.",
     "link": ""
@@ -1182,7 +1158,7 @@
     "endDate": "2027-02-28T10:30:00Z",
     "category": "Gottesdienst",
     "color": "#fbd75b",
-    "image": "assets/images/placeholder.jpg",
+    "image": "assets/images/1113863_2027_02_28T09_00_00Z.jpg",
     "location": "Eisenbahnstraße 31, 77815 Bühl",
     "description": "Der Gottesdienst ist unser Highlight der Woche! Wir lieben den Sonntag!\nAls Kirche feiern wir Gott, beten ihn an, hören eine herausfordernde Predigt und haben eine liebevolle Zeit der Gemeinschaft miteinander.",
     "link": "https://www.gemeinde-konkordia.de/gottesdienst"
