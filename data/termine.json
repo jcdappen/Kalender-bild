@@ -1,17 +1,5 @@
 [
   {
-    "id": "1113955_2026-12-08T16:30:00Z",
-    "title": "Selbsthilfegruppe Lichtblicke",
-    "startDate": "2026-12-08T16:30:00Z",
-    "endDate": "2026-12-08T18:00:00Z",
-    "category": "Sonstige Veranstaltung",
-    "color": "#16a765",
-    "image": "assets/images/placeholder.jpg",
-    "location": "",
-    "description": "Ralph Weber leitet die Gruppe",
-    "link": ""
-  },
-  {
     "id": "1112719_2026-12-09T08:30:00Z",
     "title": "Mamatreff",
     "startDate": "2026-12-09T08:30:00Z",
@@ -337,7 +325,7 @@
   },
   {
     "id": "1114372_2026-12-24T16:30:00Z",
-    "title": "Weihnachten is(s)t keiner allein",
+    "title": "An Weihnachten is(s)t keiner allein",
     "startDate": "2026-12-24T16:30:00Z",
     "endDate": "2026-12-24T21:00:00Z",
     "category": "Sonstige Veranstaltung",
