@@ -6,23 +6,6 @@
     "bild": "assets/images/ankuendigungen/wohnunggesucht-1796210240907.jpg"
   },
   {
-    "titel": "Grüße aus dem Gemeinderat",
-    "datum": "Dezember 26",
-    "beschreibung": "Liebe Konkordia-Familie,\nam 1. Dezember haben wir uns als Gemeinderat getroffen. \nWir möchten euch gerne mitnehmen, was uns bewegt hat.",
-    "bild": "assets/images/ankuendigungen/gr-1796218710304.jpg",
-    "link": "https://storage1.snappages.site/S74RKH/assets/files/Gruesse_aus_dem_Gemeinderat1226.html",
-    "linkText": "Lesen"
-  },
-  {
-    "titel": "Ausrichtung 2034 - Finanzen",
-    "datum": "Wichtige Infomrationen",
-    "beschreibung": "Am Sonntag hat uns Johannes mit hineingenommen in unsere strategische Ausrichtung bis 2034, also in die Frage, wohin Gott uns als Gemeinde führt. Außerdem hat der Finanzrat wichtige Infos zu unseren Gemeindefinanzen weitergegeben: Schaut euch dazu gern das Video an!",
-    "bild": "assets/images/ankuendigungen/thumbnail-unser-weg-2034-1793699746686.jpg",
-    "link": "https://konkordia.subspla.sh/9zc4nrf",
-    "linkText": "Video anschauen",
-    "startseite": true
-  },
-  {
     "titel": "Weihnachtskino",
     "datum": "13.12. | 16:00 Uhr | Konkordia",
     "beschreibung": "Du bist eingeladen zum Weihnachtskino in der Konkordia.\n\nDrei Filme laufen parallel: zwei für Kinder, einer für Erwachsene. Unser Begrüßungsdienst zeigt euch, wo welcher Film läuft. Popcorn & Getränke stehen bereit.\n\nAnmeldung bis zum 7.12. unter g.trapp@gemeinde-konkordia.de\nDie Erziehungsberechtigten sind während der gesamten Veranstaltungsdauer für die Aufsicht ihrer Kinder verantwortlich. Kinder unter 6 Jahren dürfen die Filme nur in Begleitung eines Erziehungsberechtigten sehen.",
@@ -86,5 +69,14 @@
     "bild": "assets/images/ankuendigungen/termine2027-1794407706653.jpg",
     "link": "https://storage1.snappages.site/S74RKH/assets/files/Termine_2027_Gemeinde.pdf",
     "linkText": "Termine PDF"
+  },
+  {
+    "titel": "Ausrichtung 2034 - Finanzen",
+    "datum": "Wichtige Infomrationen",
+    "beschreibung": "Am Sonntag hat uns Johannes mit hineingenommen in unsere strategische Ausrichtung bis 2034, also in die Frage, wohin Gott uns als Gemeinde führt. Außerdem hat der Finanzrat wichtige Infos zu unseren Gemeindefinanzen weitergegeben: Schaut euch dazu gern das Video an!",
+    "bild": "assets/images/ankuendigungen/thumbnail-unser-weg-2034-1793699746686.jpg",
+    "link": "https://konkordia.subspla.sh/9zc4nrf",
+    "linkText": "Video anschauen",
+    "startseite": true
   }
 ]
