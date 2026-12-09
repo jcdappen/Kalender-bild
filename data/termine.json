@@ -1210,5 +1210,17 @@
     "location": "Gemeinde in der Konkordia, Eisenbahnstraße 31, 77815 Bühl",
     "description": "Espresso & mehr ist unser Café als Begegnungsort für Menschen unterschiedlicher Herkunft. Montagnachmittags laden wir Geflüchtete, Immigranten und Einheimische zu Kaffee, Tee und Kuchen ein. Dazu gibt es Hausaufgabenhilfe und Angebote für Kinder und Jugendliche sowie gemeinsame Aktivitäten. So bauen wir Brücken, und alle sollen sich willkommen fühlen, voneinander lernen und gemeinsam wachsen. Du kannst mitmachen, wenn du Freude an Begegnung hast, ob beim Bewirten, bei der Hausaufgabenbetreuung oder bei der Vorbereitung.",
     "link": "https://www.gemeinde-konkordia.de/kinder"
+  },
+  {
+    "id": "1113955_2027-03-09T16:30:00Z",
+    "title": "Selbsthilfegruppe Lichtblicke",
+    "startDate": "2027-03-09T16:30:00Z",
+    "endDate": "2027-03-09T18:00:00Z",
+    "category": "Sonstige Veranstaltung",
+    "color": "#16a765",
+    "image": "assets/images/placeholder.jpg",
+    "location": "",
+    "description": "Ralph Weber leitet die Gruppe",
+    "link": ""
   }
 ]
