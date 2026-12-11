@@ -1,17 +1,5 @@
 [
   {
-    "id": "1113451_2026-12-10T16:00:00Z",
-    "title": "Alpha Jünger",
-    "startDate": "2026-12-10T16:00:00Z",
-    "endDate": "2026-12-10T18:00:00Z",
-    "category": "Sonstige Veranstaltung",
-    "color": "#16a765",
-    "image": "assets/images/placeholder.jpg",
-    "location": "",
-    "description": "Gruppe von leidenschaftlichen Startern im Glauben teilen Leben und lernen Jesus immer besser kennen.",
-    "link": ""
-  },
-  {
     "id": "1113122_2026-12-11T17:00:00Z",
     "title": "Hauskreis Ralph",
     "startDate": "2026-12-11T17:00:00Z",
@@ -260,18 +248,6 @@
     "color": "#4986e7",
     "image": "assets/images/placeholder.jpg",
     "location": "",
-    "description": "",
-    "link": ""
-  },
-  {
-    "id": "1113319_2026-12-23T15:00:00Z",
-    "title": "Weihnachten is(s)t keiner allein, Vorbereitung",
-    "startDate": "2026-12-23T15:00:00Z",
-    "endDate": "2026-12-23T21:00:00Z",
-    "category": "Sonstige Veranstaltung",
-    "color": "#16a765",
-    "image": "assets/images/placeholder.jpg",
-    "location": "Gemeinde in der Konkordia Bühl, Eisenbahnstrasse 31, 77815 Bühl",
     "description": "",
     "link": ""
   },
@@ -1197,6 +1173,18 @@
     "image": "assets/images/placeholder.jpg",
     "location": "",
     "description": "Ralph Weber leitet die Gruppe",
+    "link": ""
+  },
+  {
+    "id": "1113909_2027-03-11T16:00:00Z",
+    "title": "Alpha Jünger",
+    "startDate": "2027-03-11T16:00:00Z",
+    "endDate": "2027-03-11T18:00:00Z",
+    "category": "Sonstige Veranstaltung",
+    "color": "#16a765",
+    "image": "assets/images/placeholder.jpg",
+    "location": "",
+    "description": "Gruppe von leidenschaftlichen Startern im Glauben teilen Leben und lernen Jesus immer besser kennen.",
     "link": ""
   }
 ]
