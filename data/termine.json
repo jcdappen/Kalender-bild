@@ -1102,5 +1102,29 @@
     "location": "",
     "description": "Gruppe von leidenschaftlichen Startern im Glauben teilen Leben und lernen Jesus immer besser kennen.",
     "link": ""
+  },
+  {
+    "id": "1113482_2027-03-26T15:00:00Z",
+    "title": "Gottesdienst an Karfreitag",
+    "startDate": "2027-03-26T15:00:00Z",
+    "endDate": "2027-03-26T16:30:00Z",
+    "category": "Gottesdienst",
+    "color": "#fbd75b",
+    "image": "assets/images/placeholder.jpg",
+    "location": "Gemeinde in der Konkordia Bühl, Eisenbahnstrasse 31, 77815 Bühl",
+    "description": "Der Gottesdienst ist unser Highlight der Woche! Wir lieben den Sonntag!\nAls Kirche feiern wir Gott, beten ihn an, hören eine herausfordernde Predigt und haben eine liebevolle Zeit der Gemeinschaft miteinander.",
+    "link": "https://www.gemeinde-konkordia.de/gottesdienst"
+  },
+  {
+    "id": "1113122_2027-03-26T17:00:00Z",
+    "title": "Hauskreis Ralph",
+    "startDate": "2027-03-26T17:00:00Z",
+    "endDate": "2027-03-26T20:00:00Z",
+    "category": "Sonstige Veranstaltung",
+    "color": "#16a765",
+    "image": "assets/images/placeholder.jpg",
+    "location": "",
+    "description": "",
+    "link": ""
   }
 ]
