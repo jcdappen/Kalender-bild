@@ -1,24 +1,12 @@
 [
   {
-    "titel": "Weihnachtsgottesdienst",
-    "datum": "24.12.26 | 16:00 Uhr | Konkordia",
-    "beschreibung": "Herzliche Einladung zum **Weihnachtsgottesdienst für die ganze Familie** – mit oder ohne Kirchenerfahrung.",
-    "bild": "assets/images/ankuendigungen/weihgodi26-1794993680784.jpg",
-    "link": "https://www.gemeinde-konkordia.de/gottesdienste"
-  },
-  {
-    "titel": "An Weihnachten I(s)st keiner allein!",
-    "datum": "24.12.26 | 17:30 Uhr | Konkordia",
-    "beschreibung": "Wie?\nWir möchten einen gemeinsamen Abend verbringen, bei dem wir in weihnachtlicher Atmosphäre zusammen essen, singen und Heiligabend feiern. \n\nWo?\nIn den Räumen der \nGemeinde in der Konkordia Bühl.\nEisenbahnstraße 31, 77815 Bühl. \n\nWann?\nAn Heiligabend von 17:30 - 21 Uhr.\n\nAnmeldung: \nUm dabei zu sein kannst Du dich telefonisch, per E-Mail oder online anmelden.\n\nTelefon: 07223 9947580\nE-Mail: office@gemeinde-konkordia.de\n\nEs wäre klasse, wenn Du eine Nachspeise mitbringen könntest. Gib uns diesbezüglich gerne bei deiner Anmeldung Bescheid.",
-    "bild": "assets/images/ankuendigungen/keinerallein26-1795698658925.jpg",
-    "link": "mailto:office@gemeinde-konkordia.de?subject=Anmeldung%20An%20Weihnachten%20i%28s%29st%20keiner%20allein%21",
-    "linkText": "Anmeldung"
-  },
-  {
-    "titel": "Wohnung gesucht",
-    "datum": "SOFORT",
-    "beschreibung": "Eine dreiköpfige Familie aus unserer Mitte braucht ab Januar 2027 ein neues Zuhause. Falls du eine passende Wohnung (2-3 Zimmer) kennst oder davon hörst, sag es gern weiter und melde dich direkt bei Angela.\nangela_lindemann@web.de",
-    "bild": "assets/images/ankuendigungen/wohnunggesucht-1796210240907.jpg"
+    "titel": "Mitarbeiterdank Frühstück",
+    "datum": "30.01.27 | 9:30 Uhr | Konkordia",
+    "beschreibung": "**FRÜHSTÜCKAUF DEM BAUERNHOF**\n\nAlle Mitarbeitenden sind herzlich eingeladen, gern auch mit Kindern. Bitte Hunger mitbringen!\n\nAnmeldeweg: www.gemeinde-konkordia.de/news oder per Email an office@gemeinde-konkordia.de bis 17.01.2027. \n\nVon 11 bis 12 Uhr bieten wir ein Kinderprogramm an, in der übrigen Zeit sind die Erziehungsberechtigten für die Aufsicht ihrer Kinder verantwortlich.",
+    "bild": "assets/images/ankuendigungen/fruehstueck-auf-dem-bauernhof-1200x675-1796210426666.jpg",
+    "link": "https://gemeindekonkordia.church.tools/publicgroup/397",
+    "linkText": "Anmeldung",
+    "startseite": true
   },
   {
     "titel": "Urlaubszeit",
@@ -26,12 +14,10 @@
     "beschreibung": "Unser Gemeindebüro ist vom **25. Dezember 2026 bis einschließlich 3. Januar 2027** nicht besetzt.\n\nUnser Pastor Johannes ist etwas länger im Urlaub, nämlich vom **25. Dezember 2026 bis einschließlich 10. Januar 2027.**\n\nIn dringenden Notfällen erreichst du den Gemeinderat unter gemeinderat@gemeinde-konkordia.de.\n\nWir wünschen dir gesegnete Weihnachten und einen guten Start ins neue Jahr!"
   },
   {
-    "titel": "Mitarbeiterdank Frühstück",
-    "datum": "30.01.27 | 9:30 Uhr | Konkordia",
-    "beschreibung": "**FRÜHSTÜCKAUF DEM BAUERNHOF**\n\nAlle Mitarbeitenden sind herzlich eingeladen, gern auch mit Kindern. Bitte Hunger mitbringen!\n\nAnmeldeweg: www.gemeinde-konkordia.de/news oder per Email an office@gemeinde-konkordia.de bis 17.01.2027. \n\nVon 11 bis 12 Uhr bieten wir ein Kinderprogramm an, in der übrigen Zeit sind die Erziehungsberechtigten für die Aufsicht ihrer Kinder verantwortlich.",
-    "bild": "assets/images/ankuendigungen/fruehstueck-auf-dem-bauernhof-1200x675-1796210426666.jpg",
-    "link": "https://gemeindekonkordia.church.tools/publicgroup/397",
-    "linkText": "Anmeldung"
+    "titel": "Wohnung gesucht",
+    "datum": "SOFORT",
+    "beschreibung": "Eine dreiköpfige Familie aus unserer Mitte braucht ab Januar 2027 ein neues Zuhause. Falls du eine passende Wohnung (2-3 Zimmer) kennst oder davon hörst, sag es gern weiter und melde dich direkt bei Angela.\nangela_lindemann@web.de",
+    "bild": "assets/images/ankuendigungen/wohnunggesucht-1796210240907.jpg"
   },
   {
     "titel": "Ausrichtung 2034 - Finanzen",
